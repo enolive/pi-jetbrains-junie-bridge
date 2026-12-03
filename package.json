@@ -1,6 +1,6 @@
 {
   "name": "pi-jetbrains-junie-bridge",
-  "version": "1.3.2",
+  "version": "1.4.0",
   "description": "Pi extension that connects Pi coding agent with JetBrains Junie as the AI backend",
   "type": "module",
   "pi": {
@@ -29,13 +29,6 @@
   "engines": {
     "node": ">=22.21"
   },
-  "files": [
-    "index.ts",
-    "lib/",
-    "src/",
-    "docs/",
-    "README.md"
-  ],
   "devDependencies": {
     "@earendil-works/pi-ai": "^1.7.0",
     "@earendil-works/pi-coding-agent": "^1.7.0",
